@@ -1,7 +1,7 @@
 {
   "name": "com.deucarian.auto-defense",
   "version": "0.1.1",
-  "displayName": "Deucarian Auto Defense",
+  "displayName": "KernKit Auto Defense",
   "description": "Idle Auto Defense and Auto Tower Defense orchestration for central objectives, perimeter spawning, mounted weapons, targeting, and lower-package composition.",
   "unity": "6000.3",
   "author": {
