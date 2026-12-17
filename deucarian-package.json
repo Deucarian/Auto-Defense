@@ -1,6 +1,6 @@
 {
   "packageId": "com.deucarian.auto-defense",
-  "displayName": "Deucarian Auto Defense",
+  "displayName": "KernKit Auto Defense",
   "samplePolicy": "playable-scene",
   "ownedCapabilities": [],
   "runtimeAssemblies": [
